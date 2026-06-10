@@ -1,0 +1,20 @@
+{
+  "name": "gochi",
+  "version": "0.1.0",
+  "description": "Gochi – a little virtual pet mobile app",
+  "private": true,
+  "scripts": {
+    "start": "npx serve www",
+    "android": "npx cap sync android && npx cap run android",
+    "ios": "npx cap sync ios && npx cap run ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/ios": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0",
+    "serve": "^14.2.0"
+  }
+}

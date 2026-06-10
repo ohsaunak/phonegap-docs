@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+
+# Generated native projects (run `npx cap add android` / `npx cap add ios` to recreate,
+# or remove these lines once you start customizing the native projects)
+android/
+ios/
